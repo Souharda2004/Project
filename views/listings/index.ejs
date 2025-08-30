@@ -1,0 +1,17 @@
+<% layout("/layouts/boilerplate") -%>
+
+<h3 class="mt-2">All Listings</h3>
+
+<div class="card-grid">
+  <% for (let list of lists) { %>
+    <a href="/listings/<%=list.id%>">
+    <div class="card card-1">
+      <img src="<%= list.image %>" class="card-img-top">
+      <div class="card-body">
+        <p class="card-title"><b><%= list.title %></b></p>
+        <p class="card-price">&#8377; <%= list.price.toLocaleString('en-IN') %></p>
+      </div>
+    </div>
+    </a>
+  <% } %>
+</div>

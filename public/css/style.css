@@ -1,0 +1,150 @@
+body{
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container{
+    flex:1;
+}
+a{
+    text-decoration: none;
+}
+
+/*? Navbar */
+/* Navbar Container */
+.navbar {
+    height: 4.5rem;
+    background-color: #ffffff; /* White background */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05); /* Soft shadow for depth */
+    transition: background-color 0.3s ease-in-out, height 0.3s ease-in-out;
+}
+
+/* Brand Icon */
+.fa-compass {
+    color: #fe424d; /* Accent red */
+    font-size: 1.8rem; /* Balanced with height */
+    transition: transform 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+.fa-compass:hover {
+    transform: rotate(-10deg) scale(1.1);
+    color: #e83e4d; /* Slightly darker red on hover */
+}
+
+/* Nav Links */
+.nav-link {
+    color: #222222;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    padding: 0.5rem 1rem;
+    transition: color 0.2s ease-in-out, background-color 0.2s ease-in-out;
+}
+.nav-link:hover,
+.nav-link:focus {
+    color: #0d6efd;
+    background-color: rgba(13, 110, 253, 0.05); /* Soft blue hover bg */
+    border-radius: 4px;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .navbar {
+        height: auto;
+    }
+    .nav-link {
+        padding: 0.75rem 1rem;
+    }
+}
+
+
+/*? Footer */
+.f-info-links a{
+    text-decoration: none;
+    color: #222222;
+}
+.f-info-links a:hover{
+    text-decoration: underline;
+}
+.f-info{
+    height: 8rem;
+    background-color: #ebebeb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+}
+.f-info-links, .f-info-socias{
+    width: 100%;
+}
+.f-info-socias i{
+    margin-right: 1rem;
+    font-size: 1.2rem;
+}
+
+
+/*? Card */
+/* Card Grid Layout */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); /* Shrinks nicely on small screens */
+    gap: 1.25rem;
+    padding: 0.5rem;
+}
+
+/* Card Image */
+.card-img-top {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 1rem !important;
+    transition: filter 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+.card-img-top:hover {
+    filter: brightness(0.9);
+}
+
+/* Card Container */
+.card-1{
+    border: none !important;
+    /* border-radius: 1rem 1rem 0 0 !important; */
+    overflow: hidden;/*  Keeps image corners rounded */
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+.card-1:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+/* Card Body */
+.card-body {
+    padding: 0.75rem 1rem !important;
+}
+
+/* Title & Price */
+.card-title {
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+.card-price {
+    font-weight: 500;
+    color: #0d6efd;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+    .card-grid {
+        grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+    }
+}
+@media (max-width: 480px) {
+    .card-grid {
+        grid-template-columns: 1fr; /* Stack cards on small screens */
+    }
+    .card-body {
+        padding: 0.5rem 0.75rem !important;
+    }
+}
+

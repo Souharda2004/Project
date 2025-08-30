@@ -1,0 +1,66 @@
+<% layout("/layouts/boilerplate") -%>
+<div class="col-8 offset-2">
+  <div class="p-4 shadow rounded bg-light">
+    <h3 class="text-center mb-4 text-primary">Create a New Listing</h3>
+
+    <form action="/listings" method="POST" novalidate class="needs-validation">
+      <div class="mb-3">
+        <label for="title" class="form-label"><b>Title</b> </label>
+        <input name="listing[title]" placeholder="Add a catchy title" id="title" class="form-control shadow-sm" required>
+        <div class="valid-feedback">Title looks good</div>
+      </div>
+
+      <div class="mb-3">
+        <label for="description" class="form-label"><b>Description</b></label>
+        <textarea name="listing[description]" placeholder="Enter a detailed description" id="description" class="form-control shadow-sm" rows="4" required></textarea>
+      </div>
+ 
+      <div class="mb-3">
+        <label for="image" class="form-label"><b>Image Link</b></label>
+        <input name="listing[image]" placeholder="Enter image URL" id="image" class="form-control shadow-sm">
+      </div>
+
+      <div class="row mb-3">
+        <div class="col-md-4">
+          <label for="price" class="form-label"><b>Price</b></label>
+          <input type="number" name="listing[price]" placeholder="Enter price" class="form-control shadow-sm" required>
+        </div>
+
+        <div class="col-md-8">
+          <label for="country" class="form-label fw"><b>Country</b></label>
+          <input name="listing[country]" placeholder="Enter country" class="form-control shadow-sm" required>
+        </div>
+      </div>
+
+      <div class="mb-4">
+        <label for="location" class="form-label"><b>Location</b></label>
+        <input name="listing[location]" placeholder="Enter location" class="form-control shadow-sm" required>
+      </div>
+
+      <div class="text-center">
+        <button class="btn btn-primary px-4">Add Listing</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+<!--
+| **Addition**                  | **Where Used**                           | **Purpose / Effect**                                                                        |
+| ----------------------------- | ---------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `p-4`                         | On outer `<div>`                         | Adds **padding** around the form content for visual breathing space.                        |
+| `shadow`                      | On outer `<div>`                         | Gives the container a **soft shadow**, making it look slightly raised (card-like).          |
+| `rounded`                     | On outer `<div>`                         | Adds **rounded corners** to the form container for a smoother, modern look.                 |
+| `bg-light`                    | On outer `<div>`                         | Sets a **light gray background** to contrast with the page background.                      |
+| `mb-*` (e.g., `mb-3`, `mb-4`) | Between form groups                      | Adds **bottom margin** to space out input fields vertically.                                |
+| `fw-bold`                     | On all `<label>` elements                | Makes label text **bold** for better readability and structure.                             |
+| `shadow-sm`                   | On `<input>` and `<textarea>`            | Adds a **subtle shadow** to inputs, giving them a soft 3D appearance.                       |
+| `text-center`                 | On `<h3>` and button wrapper             | Centers the **heading** and the **submit button** horizontally.                             |
+| `text-primary`                | On `<h3>`                                | Makes the form heading **blue** (Bootstrap's primary color). Looks clean and vibrant.       |
+| `rows="4"`                    | On `<textarea>`                          | Makes the **description box taller**, showing 4 lines by default.                           |
+| `required`                    | On all `<input>` and `<textarea>` fields | Forces users to **fill in all fields** before submitting the form (client-side validation). |
+| `px-4`                        | On submit button                         | Adds **horizontal padding** for a wider, more clickable button.                             |
+| `btn-primary`                 | On submit button                         | Changes the button color to **Bootstrap's blue**, standing out more.                        |
+-->
+
+
